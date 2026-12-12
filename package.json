@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "clean": "echo 'nothing to clean'",
+    "test": "node --test index.test.ts",
     "build": "echo 'nothing to build'",
     "check": "echo 'nothing to check'"
   },
